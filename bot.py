@@ -4,9 +4,9 @@ import time
 import json
 import os
 
-TOKEN = "9155030297:AAGWX1QfAzjp4JdWm-m2qwAfYJZn2eIqsNk"
-CHANNEL = "@pervogo_news"
-ADMIN_ID = 1521804607  # ваш Telegram ID (число, без кавычек)
+TOKEN = ""
+CHANNEL = ""
+ADMIN_ID = 1
 USERS_FILE = "users.json"
 
 bot = telebot.TeleBot(TOKEN)
